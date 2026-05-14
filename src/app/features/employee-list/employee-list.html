@@ -1,0 +1,62 @@
+<div class="employee-list container-fluid mt-4">
+  <!-- ================= TOP BAR ================= -->
+  <div class="top-bar d-flex justify-content-between align-items-center mb-3">
+    <!-- TITLE -->
+    <h2 class="dashboard-title mb-0">👨‍💼 Employee Dashboard</h2>
+
+    <!-- LOGOUT BUTTON -->
+    <button class="btn btn-logout" (click)="logout()">🚪 Logout</button>
+  </div>
+
+  <!-- ================= ADD BUTTON ================= -->
+  <a class="btn add-btn mb-3" routerLink="/employees/add-employee"> ➕ Add Employee </a>
+
+  <!-- ================= EMPTY STATE ================= -->
+  @if (employees.length === 0) {
+    <div class="empty-state text-center text-light mt-4">😐 No employees found</div>
+  }
+
+  <!-- ================= TABLE ================= -->
+  @if (employees.length > 0) {
+    <div class="table-responsive">
+      <table class="table table-hover employee-table">
+        <!-- HEADER -->
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Position</th>
+            <th>Experience</th>
+            <th>Salary</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <!-- BODY -->
+        <tbody>
+          @for (e of employees; track e.id; let i = $index) {
+            <tr>
+              <td>{{ i + 1 }}</td>
+              <td>{{ e.name }}</td>
+              <td>{{ e.email }}</td>
+
+              <td>{{ e.department?.name || e.department }}</td>
+              <td>{{ e.position?.level || e.position }}</td>
+              <td>{{ e.experience?.range || e.experience }}</td>
+
+              <td>💰 {{ e.salary }}</td>
+
+              <td>
+                <button class="btn btn-primary btn-sm me-2" (click)="edit(e.id)">✏️ Edit</button>
+
+                <button class="btn btn-danger btn-sm" (click)="delete(e.id)">❌ Delete</button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</div>

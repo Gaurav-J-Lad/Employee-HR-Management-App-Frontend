@@ -1,0 +1,79 @@
+<div class="login-page d-flex flex-column justify-content-center align-items-center vh-100">
+  <!-- ================= PAGE HEADER ================= -->
+  <div class="text-center mb-4">
+    <!-- APP TITLE -->
+    <h2 class="fw-bold">🏢 Employee HR Dashboard</h2>
+
+    <!-- SUBTITLE -->
+    <p>📊 Manage employees, departments & performance efficiently</p>
+  </div>
+
+  <!-- ================= LOGIN CARD ================= -->
+  <div class="card shadow-lg p-4 login-card">
+    <!-- CARD TITLE -->
+    <h4 class="text-center mb-3">🔐 Login</h4>
+
+    <!-- ================= LOGIN FORM ================= -->
+    <form [formGroup]="loginForm" (ngSubmit)="login()">
+      <!-- ================= USERNAME FIELD ================= -->
+      <div class="mb-3">
+        <label class="form-label">👤 Username</label>
+
+        <input
+          type="text"
+          class="form-control"
+          formControlName="username"
+          placeholder="Enter username"
+        />
+
+        @if (loginForm.controls.username.touched && loginForm.controls.username.invalid) {
+          <small class="error-text">
+            @if (loginForm.controls.username.errors?.['required']) {
+              ⚠️ Username is required
+            }
+
+            @if (loginForm.controls.username.errors?.['minlength']) {
+              📏 Minimum 3 characters required
+            }
+          </small>
+        }
+      </div>
+
+      <!-- ================= PASSWORD FIELD ================= -->
+      <div class="mb-3">
+        <label class="form-label">🔑 Password</label>
+
+        <input
+          type="password"
+          class="form-control"
+          formControlName="password"
+          placeholder="Enter password"
+        />
+
+        @if (loginForm.controls.password.touched && loginForm.controls.password.invalid) {
+          <small class="error-text">
+            @if (loginForm.controls.password.errors?.['required']) {
+              ⚠️ Password is required
+            }
+
+            @if (loginForm.controls.password.errors?.['minlength']) {
+              🔐 Minimum 4 characters required
+            }
+          </small>
+        }
+      </div>
+
+      <!-- ================= SUBMIT BUTTON ================= -->
+      <button class="btn btn-primary w-100 py-2" type="submit" [disabled]="loginForm.invalid">
+        🚪 Login
+      </button>
+    </form>
+
+    <!-- ================= REGISTER LINK ================= -->
+    <div class="text-center mt-3">
+      <span class="text-muted">🆕 New here?</span>
+
+      <a routerLink="/register" class="ms-1 text-decoration-none fw-semibold"> 📝 Register </a>
+    </div>
+  </div>
+</div>

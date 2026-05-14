@@ -1,0 +1,244 @@
+/* ================= FULL PAGE BACKGROUND ================= */
+
+:host {
+  display: block;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b1220, #111827);
+  padding: 20px;
+}
+
+/* ================= PAGE WRAPPER ================= */
+
+.employee-form {
+  position: relative;
+  max-width: 650px;
+  margin: auto;
+  padding-top: 20px;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* ================= TOP ACTIONS ================= */
+
+.top-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ================= BUTTON COMMON ================= */
+
+.btn-list,
+.btn-logout,
+.employee-form .btn-primary {
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  color: white;
+  padding: 11px 18px;
+  letter-spacing: 0.3px;
+}
+
+/* ================= EMPLOYEE LIST BUTTON ================= */
+
+.btn-list {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+.btn-list:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.35);
+  color: white;
+}
+
+/* ================= LOGOUT BUTTON ================= */
+
+.btn-logout {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.btn-logout:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.35);
+  color: white;
+}
+
+/* ================= BUTTON ACTIVE ================= */
+
+.employee-form .btn-primary:active,
+.btn-list:active,
+.btn-logout:active {
+  transform: scale(0.97);
+}
+
+/* ================= TITLE ================= */
+
+.employee-form .form-title {
+  color: #f1f5f9;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  text-shadow: 0 2px 15px rgba(34, 197, 94, 0.2);
+}
+
+/* ================= FORM CARD ================= */
+
+.employee-form .form-card {
+  background: rgba(15, 23, 42, 0.95);
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ================= INPUTS ================= */
+
+.employee-form .form-control,
+.employee-form .form-select {
+  border-radius: 12px;
+  padding: 13px 14px;
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  color: #f8fafc;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  min-height: 50px;
+}
+
+/* ================= PLACEHOLDER ================= */
+
+.employee-form .form-control::placeholder {
+  color: #94a3b8;
+}
+
+/* ================= DROPDOWN ================= */
+
+.employee-form .form-select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%2322c55e' viewBox='0 0 16 16'%3E%3Cpath d='M1.5 5.5 8 12l6.5-6.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 14px;
+
+  padding-right: 42px;
+  cursor: pointer;
+}
+
+/* ================= DROPDOWN OPTIONS ================= */
+
+.employee-form .form-select option {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+/* ================= FOCUS EFFECT ================= */
+
+.employee-form .form-control:focus,
+.employee-form .form-select:focus {
+  border-color: #22c55e;
+  background-color: #111827;
+  color: #ffffff;
+
+  box-shadow: 0 0 0 0.22rem rgba(34, 197, 94, 0.2);
+}
+
+/* ================= VALID / INVALID ================= */
+
+.employee-form .form-control.ng-invalid.ng-touched,
+.employee-form .form-select.ng-invalid.ng-touched {
+  border-color: #ef4444;
+  box-shadow: 0 0 0 0.14rem rgba(239, 68, 68, 0.15);
+}
+
+.employee-form .form-control.ng-valid.ng-touched,
+.employee-form .form-select.ng-valid.ng-touched {
+  border-color: #22c55e;
+}
+
+/* ================= SAVE BUTTON ================= */
+
+.employee-form .btn-primary {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+  padding: 13px;
+  font-size: 1rem;
+}
+
+.employee-form .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(34, 197, 94, 0.35);
+}
+
+/* ================= DISABLED BUTTON ================= */
+
+.employee-form .btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ================= ERROR TEXT ================= */
+
+.error-text {
+  color: #ef4444;
+  font-size: 0.83rem;
+  font-weight: 500;
+  margin-top: 6px;
+  display: block;
+}
+
+/* ================= SPACING ================= */
+
+.employee-form .mb-3 {
+  margin-bottom: 20px !important;
+}
+
+.employee-form .mb-4 {
+  margin-bottom: 28px !important;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .employee-form {
+    max-width: 100%;
+    padding-top: 0;
+  }
+
+  .employee-form .form-card {
+    padding: 22px;
+  }
+
+  .top-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-list,
+  .btn-logout {
+    width: 100%;
+  }
+
+  .employee-form .form-title {
+    font-size: 1.6rem;
+  }
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

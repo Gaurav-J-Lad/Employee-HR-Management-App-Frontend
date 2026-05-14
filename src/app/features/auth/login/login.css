@@ -1,0 +1,100 @@
+/* ================= PAGE BACKGROUND ================= */
+.login-page {
+  background: linear-gradient(135deg, #0b1220, #111827);
+}
+
+/* ================= LOGIN CARD ================= */
+.login-card {
+  width: 380px;
+  border-radius: 16px;
+  border: none;
+  background: rgba(17, 24, 39, 0.92);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* ================= PAGE TITLE ================= */
+h2 {
+  color: #e5e7eb;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* ================= SUBTITLE ================= */
+.login-page p {
+  color: rgba(229, 231, 235, 0.7);
+}
+
+/* ================= CARD TITLE ================= */
+.login-card h4 {
+  color: #5eead4;
+  font-weight: 600;
+}
+
+/* ================= FORM LABELS ================= */
+.form-label {
+  font-weight: 500;
+  color: #5eead4;
+}
+
+/* ================= INPUT FIELDS ================= */
+.form-control {
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #334155;
+  background-color: #0f172a;
+  color: #e5e7eb;
+  transition: 0.2s;
+  font-weight: 500;
+}
+
+/* PLACEHOLDER */
+.form-control::placeholder {
+  color: #64748b;
+}
+
+/* FOCUS */
+.form-control:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 0.2rem rgba(20, 184, 166, 0.25);
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+/* ================= BUTTON ================= */
+.btn-primary {
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.2s;
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(20, 184, 166, 0.35);
+}
+
+/* ================= REGISTER SECTION (FIXED WHITE TEXT) ================= */
+.login-card .text-muted {
+  color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.login-card a {
+  color: #ffffff !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-card a:hover {
+  color: #5eead4 !important;
+  text-decoration: underline;
+}
+
+/* ================= ERROR ================= */
+.error-text {
+  color: #fb7185;
+  font-size: 0.8rem;
+  font-weight: 500;
+}

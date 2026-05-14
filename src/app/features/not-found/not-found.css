@@ -1,0 +1,82 @@
+/* ================= PAGE BACKGROUND ================= */
+.notfound-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0b1220, #111827);
+  padding: 20px;
+}
+
+/* ================= 404 ERROR TEXT ================= */
+.notfound-error-code {
+  font-size: 140px;
+  font-weight: 900;
+  color: #14b8a6;
+  margin-bottom: 10px;
+  text-shadow: 0 10px 25px rgba(20, 184, 166, 0.25);
+  animation: notfoundBounce 2s infinite;
+}
+
+/* ================= SUBTITLE ================= */
+.notfound-subtitle {
+  color: #cbd5e1;
+  font-size: 1.1rem;
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+/* ================= BUTTON CONTAINER ================= */
+.notfound-button-box {
+  width: 250px;
+}
+
+/* ================= BUTTON ================= */
+.notfound-btn-theme {
+  background: linear-gradient(135deg, #0f766e, #14b8a6);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 8px 20px rgba(20, 184, 166, 0.25);
+}
+
+/* ================= BUTTON HOVER ================= */
+.notfound-btn-theme:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(20, 184, 166, 0.35);
+  color: white;
+}
+
+/* ================= BUTTON ACTIVE ================= */
+.notfound-btn-theme:active {
+  transform: scale(0.97);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes notfoundBounce {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .notfound-error-code {
+    font-size: 100px;
+  }
+
+  .notfound-subtitle {
+    font-size: 1rem;
+  }
+
+  .notfound-button-box {
+    width: 100%;
+  }
+}
